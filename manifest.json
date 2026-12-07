@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Auto-Refresh",
+  "version": "1.0.0",
+  "description": "Periodically reloads open tabs matching a list of sites, each with its own interval.",
+  "permissions": ["alarms", "storage", "scripting", "tabs"],
+  "optional_host_permissions": ["http://*/*", "https://*/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Tab Auto-Refresh settings" },
+  "options_ui": { "page": "options.html", "open_in_tab": true }
+}
