@@ -1,0 +1,9 @@
+body { font: 14px system-ui, sans-serif; max-width: 900px; margin: 2rem auto; padding: 0 1rem; }
+form { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
+#url { flex: 1 1 300px; padding: .4rem; }
+input[type=number] { width: 5rem; }
+table { width: 100%; border-collapse: collapse; margin-top: 1.5rem; }
+th, td { text-align: left; padding: .4rem; border-bottom: 1px solid #ddd; }
+td.url { word-break: break-all; }
+.muted { color: #666; }
+.error { color: #b00020; }

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Tab Auto-Refresh</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <h1>Tab Auto-Refresh</h1>
+
+  <form id="add-form">
+    <input id="url" type="url" placeholder="https://example.com/app/" required>
+    <label>Every <input id="interval" type="number" min="1" max="1440" value="5" required> min</label>
+    <label><input id="skip-login" type="checkbox" checked> Skip on login screen</label>
+    <button type="submit">Add</button>
+  </form>
+  <p id="error" class="error" hidden></p>
+
+  <table>
+    <thead>
+      <tr><th>URL prefix</th><th>Interval (min)</th><th>Skip on login</th><th>Enabled</th><th>Last run</th><th></th></tr>
+    </thead>
+    <tbody id="sites"></tbody>
+  </table>
+  <p id="empty" class="muted">No site yet.</p>
+
+  <p class="muted">
+    Every open tab whose URL starts with the prefix is reloaded at the chosen interval.
+    “Skip on login screen” leaves the tab alone while a password field is visible.
+  </p>
+
+  <template id="row">
+    <tr>
+      <td class="url"></td>
+      <td><input class="interval" type="number" min="1" max="1440"></td>
+      <td><input class="skip-login" type="checkbox"></td>
+      <td><input class="enabled" type="checkbox"></td>
+      <td class="last-run muted"></td>
+      <td><button class="remove" type="button">Remove</button></td>
+    </tr>
+  </template>
+
+  <script src="common.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>
